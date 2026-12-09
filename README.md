@@ -103,8 +103,6 @@ npm install
 | `npm test` | تشغيل اختبارات الحسابات المالية |
 | `npm run lint` | فحص الكود |
 
-> **ملاحظة:** يجب أن تكون قيمة `build.devUrl` في `src-tauri/tauri.conf.json` هي `http://localhost:3000` حتى يعمل `npm run tauri dev`.
-
 > **وضع المتصفح** للمعاينة فقط: بياناته في `localStorage` ومنفصلة عن بيانات التطبيق.
 
 ## هيكل المشروع

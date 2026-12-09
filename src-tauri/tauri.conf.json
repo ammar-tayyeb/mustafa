@@ -1,18 +1,18 @@
 {
   "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
-  "productName": "warehouse",
+  "productName": "ALWAJI",
   "version": "0.1.0",
   "identifier": "com.mustafa.warehouse",
   "build": {
     "frontendDist": "../dist",
-    "devUrl": "http://localhost:1420",
+    "devUrl": "http://localhost:3000",
     "beforeDevCommand": "npm run dev",
     "beforeBuildCommand": "npm run build"
   },
   "app": {
     "windows": [
       {
-        "title": "WareHouse",
+        "title": "ALWAJI",
         "width": 1000,
         "height": 700,
         "resizable": true,
